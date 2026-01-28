@@ -185,6 +185,8 @@ type RunWorkflowsReq struct {
 	IsAsync bool `json:"is_async,omitempty"`
 
 	AppID string `json:"app_id,omitempty"`
+
+	WorkflowVersion string `json:"workflow_version,omitempty"`
 }
 
 // ResumeRunWorkflowsReq represents request for resuming workflow runs
