@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/coze-dev/coze-go"
+	"gitlab.intsig.net/cs-hw-server/core-capability/coze-go"
 )
 
 // This examples is about how to use the device oauth process to acquire user authorization.

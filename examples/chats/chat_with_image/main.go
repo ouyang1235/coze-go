@@ -9,7 +9,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/coze-dev/coze-go"
+	"gitlab.intsig.net/cs-hw-server/core-capability/coze-go"
 )
 
 // This examples is about how to use the streaming interface to start a chats request

@@ -16,7 +16,7 @@ Key Features:
 ## Installation
 
 ```bash
-go get github.com/coze-dev/coze-go
+go get gitlab.intsig.net/cs-hw-server/core-capability/coze-go
 ```
 
 ## Usage

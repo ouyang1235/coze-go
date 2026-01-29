@@ -7,8 +7,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/coze-dev/coze-go/examples/websockets/util"
 	"github.com/stretchr/testify/assert"
+	"gitlab.intsig.net/cs-hw-server/core-capability/coze-go/examples/websockets/util"
 )
 
 type chatSuccessTestdataHandler struct {

@@ -8,8 +8,9 @@ import (
 	"net"
 	"os"
 
-	"github.com/coze-dev/coze-go"
-	"github.com/coze-dev/coze-go/examples/websockets/util"
+	"github.com/gorilla/websocket"
+	"gitlab.intsig.net/cs-hw
+	"gitlab.intsig.net/cs-hw-server/core-capability/coze-go"
 	"github.com/gorilla/websocket"
 )
 

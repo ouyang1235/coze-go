@@ -6,7 +6,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/coze-dev/coze-go"
+	"gitlab.intsig.net/cs-hw-server/core-capability/coze-go"
 )
 
 type handler struct {

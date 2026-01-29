@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/coze-dev/coze-go"
+	"gitlab.intsig.net/cs-hw-server/core-capability/coze-go"
 )
 
 // How to effectuate OpenAPI authorization through the OAuth Proof Key for Code Exchange method.

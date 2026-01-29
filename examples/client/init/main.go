@@ -6,7 +6,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/coze-dev/coze-go"
+	"gitlab.intsig.net/cs-hw-server/core-capability/coze-go"
 )
 
 // This examples demonstrates how to initialize the Coze client with different configurations.

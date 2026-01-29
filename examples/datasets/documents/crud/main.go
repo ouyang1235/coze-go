@@ -6,7 +6,7 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/coze-dev/coze-go"
+	"gitlab.intsig.net/cs-hw-server/core-capability/coze-go"
 )
 
 func main() {

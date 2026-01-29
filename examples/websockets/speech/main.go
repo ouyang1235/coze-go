@@ -6,8 +6,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/coze-dev/coze-go"
-	"github.com/coze-dev/coze-go/examples/websockets/util"
+	"gitlab.intsig.net/cs-hw-server/core-capability/coze-go"
+	"gitlab.intsig.net/cs-hw-server/core-capability/coze-go/examples/websockets/util"
 )
 
 type handler struct {
