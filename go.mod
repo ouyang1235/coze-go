@@ -1,4 +1,4 @@
-module github.com/coze-dev/coze-go
+module gitlab.intsig.net/cs-hw-server/core-capability/coze-go
 
 go 1.18
 
